@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.log
+*.env
+data/
+target/
+kafka/plugins/
+flink/plugins/
